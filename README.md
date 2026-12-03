@@ -80,7 +80,8 @@ omarchy theme bg next
 
 ## Licence
 
-MIT, Copyright (c) 2026 Marc @keasbeexd — see [LICENSE](LICENSE).
+AGPL-3.0-or-later, Copyright (c) 2026 Marc @keasbeexd; see [LICENSE](LICENSE).
+Earlier commits were released under MIT.
 
 The theme these extras are for is keylimesoda's
 [omarchy-turbo-pascal-theme](https://github.com/keylimesoda/omarchy-turbo-pascal-theme),
